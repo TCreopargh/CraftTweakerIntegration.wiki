@@ -37,6 +37,20 @@ RecipePattern.init("dsdafg", <minecraft:wool>, [
 .and('b', <minecraft:stick>)
 .and('c', <ore:ingotIron>)
 .setMirrored(true)
+.build();
+
+RecipePattern.init(<minecraft:wool>, [
+    "AAA",
+    "S S",
+    "GGG"
+])
+.map({
+    A: <minecraft:apple>,
+    S: <minecraft:stick>,
+    G: <ore:ingotGold>
+})
+.setMirrored(true)
+.setName("blabla")
 .setAction(function(out, cInfo, player) {
 	player.xp += 1;
 })
