@@ -1,5 +1,9 @@
 The Connection class allows retrieving data from the internet. Due to security concerns you can currently only get raw text from a web page.
 
+Importing class
+``` ZenScript
+import mods.ctutil.net.Connection;
+```
 ## Methods
 Method|Description
 ---|---
