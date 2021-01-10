@@ -21,6 +21,9 @@ public static int HOUR_OF_DAY() | Field type representation
 public static int MINUTE() | Field type representation
 public static int SECOND() | Field type representation
 public static int MILLISECOND() | Field type representation
+public static int ZONE_OFFSET() | 
+public static int DST_OFFSET() | 
+public static int FIELD_COUNT() |
 public static int SUNDAY() | Used in DAY_OF_WEEK field
 public static int MONDAY() | Used in DAY_OF_WEEK field
 public static int TUESDAY() | Used in DAY_OF_WEEK field
