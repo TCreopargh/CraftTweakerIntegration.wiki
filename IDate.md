@@ -6,7 +6,7 @@ IDate is internally implemented with java.util.Calendar.
 
 Importing class
 ``` ZenScript
-import mods.ctutil.date.IDate;
+import mods.ctintegration.date.IDate;
 ```
 ## Getters and Setters
 Zen Getter|Return Type|Zen Setter|Setter argument|Description
