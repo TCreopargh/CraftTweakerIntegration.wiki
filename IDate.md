@@ -2,6 +2,8 @@ IDate is an interface that allows access to system time and date formatting.
 
 You can get an instance of IDate from DateUtil.
 
+IDate is internally implemented with java.util.Calendar.
+
 ## Getters and Setters
 Zen Getter|Return Type|Zen Setter|Setter argument|Description
 ---|---|---|---|---
