@@ -4,6 +4,10 @@ You can get an instance of IDate from DateUtil.
 
 IDate is internally implemented with java.util.Calendar.
 
+Importing class
+``` ZenScript
+import mods.ctutil.date.IDate;
+```
 ## Getters and Setters
 Zen Getter|Return Type|Zen Setter|Setter argument|Description
 ---|---|---|---|---
