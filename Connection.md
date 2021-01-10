@@ -2,7 +2,7 @@ The Connection class allows retrieving data from the internet. Due to security c
 
 Importing class
 ``` ZenScript
-import mods.ctutil.net.Connection;
+import mods.ctintegration.net.Connection;
 ```
 ## Methods
 Method|Description
