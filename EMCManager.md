@@ -12,8 +12,10 @@ static void setEMC(IIngredient ingredient, long value) | Sets EMC for all items 
 
 ### IItemStack expansion
 
-You can now call IItemStack#emc to get or set an IItemStack's emc value.
-also there's a ZenGetter for IItemStack#emcSellValue.
+Getter | Return Type | Setter | Setter Parameters | Description
+--- | --- | --- | --- | ---
+emc | long | emc | long |
+emcSellValue | long | - | - |
 
 ## Examples
 ``` ZenScript
