@@ -3,7 +3,7 @@ This only works if you have ProjectE installed.
 
 Importing class
 ``` ZenScript
-import mods.ctutil.projecte.EMCManager;
+import mods.ctintegration.projecte.EMCManager;
 ```
 ## Methods
 Method | Description
