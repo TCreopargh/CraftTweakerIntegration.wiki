@@ -8,3 +8,11 @@ Connection setConnectTimeout(int timeout) | Default timeout is 5000 if you don't
 Connection setReadTimeout(int timeout) | Sets the read timeout, default is 5000
 Connection setRequestProperty(String key, String value) | Don't use this if you have no idea what it is
 String readToString() | gets all of the raw text from the requested URL. Returns null if caught exception.
+
+## Example
+``` ZenScript
+var str as string = Connection.openUrl("https://pastebin.com/raw/zPSmcnJE")
+   .setConnectTimeout(4000)
+   .setReadTimeout(4000)
+   .readToString();
+```
