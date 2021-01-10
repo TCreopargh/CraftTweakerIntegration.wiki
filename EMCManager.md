@@ -1,5 +1,10 @@
 Allows you to manage ProjectE's EMC values in CraftTweaker.
 This only works if you have ProjectE installed.
+
+Importing class
+``` ZenScript
+import mods.ctutil.projecte.EMCManager;
+```
 ## Methods
 Method | Description
 --- | ---
