@@ -1,5 +1,9 @@
 Provides utilities for [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/IData/).
 
+Importing class
+``` ZenScript
+import mods.ctutil.util.DataUtil;
+```
 ## Methods
 Method | Description
 --- | ---
