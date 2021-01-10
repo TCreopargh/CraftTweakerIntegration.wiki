@@ -11,6 +11,7 @@ static void setEMC(IItemStack item, long value) | Sets the EMC of an item. note:
 static void setEMC(IIngredient ingredient, long value) | Sets EMC for all items in an [IIngredient](https://docs.blamejared.com/1.12/en/Vanilla/Variable_Types/IIngredient/)
 
 ### IItemStack expansion
+You can call these methods on an IItemStack instance.
 
 Getter | Return Type | Setter | Setter Parameters | Description
 --- | --- | --- | --- | ---
