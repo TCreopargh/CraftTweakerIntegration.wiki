@@ -3,7 +3,7 @@ IDate is an interface that allows access to system time and date formatting.
 You can get an instance of IDate from DateUtil.
 
 ## Getters and Setters
-Zen Getter|Return Type|Zen Setter|Setter argument|description
+Zen Getter|Return Type|Zen Setter|Setter argument|Description
 ---|---|---|---|---
 timeInMillis|long|timeInMillis|long|get/set the total milliseconds has passed since 1/1/1970
 year|int|year|int|
@@ -16,7 +16,7 @@ second|int|second|int|
 milliSecond|int|milliSecond|int|
 
 ## Methods
-Method|description
+Method|Description
 ---|---
 int getField(int field)|Field representations can be retrieved from DateUtil
 void setField(int field, int value)|
