@@ -1,6 +1,7 @@
 Allows you to manage ProjectE's EMC values in CraftTweaker
 ## Methods
 Method | Description
+--- | ---
 static void mapEMC() | ProjectE normally maps emc values when the server starts, which is way later than when CraftTweaker registers it's recipes. If you want to get the EMC value outside of an event, you will have to call this method first to force ProjectE to map the EMC values. Otherwise, you will get 0 EMC for every item. Make sure not to use this for a lot of times because mapping EMC takes a long time, especially on large modpacks.
 static long getEMC(IItemStack item) | Gets the EMC value for an item. If you want to use this outside of events you will have to call mapEMC first.
 static long getEMCSellValue(IItemStack item) | Gets the sell value for an item, depends on your ProjectE configuration. Also same as above, call mapEMC first.
