@@ -1,6 +1,10 @@
 Provides access to ScalingHealth's difficulty.
 ScalingHealth must be installed for this to work.
 
+Importing class
+``` ZenScript
+import mods.ctutil.scalinghealth.DifficultyManager;
+```
 ## Methods
 Method | Description
 --- | ---
