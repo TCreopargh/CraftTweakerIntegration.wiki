@@ -1,4 +1,5 @@
-Allows you to manage ProjectE's EMC values in CraftTweaker
+Allows you to manage ProjectE's EMC values in CraftTweaker.
+This only works if you have ProjectE installed.
 ## Methods
 Method | Description
 --- | ---
@@ -8,6 +9,11 @@ static long getEMCSellValue(IItemStack item) | Gets the sell value for an item, 
 static boolean isEMCSet(IItemStack item) | Returns if an item's EMC value has been set
 static void setEMC(IItemStack item, long value) | Sets the EMC of an item. note: if you get the same item's EMC value after setting the value for it, you will still get the old value, unless you call mapEMC() again after setting the item's EMC and before getting it.
 tatic void setEMC(IIngredient ingredient, long value) | Sets EMC for all items in an [IIngredient](https://docs.blamejared.com/1.12/en/Vanilla/Variable_Types/IIngredient/)
+
+### IItemStack expansion
+
+You can now call IItemStack#emc to get or set an IItemStack's emc value.
+also there's a ZenGetter for IItemStack#emcSellValue.
 
 ## Examples
 ``` ZenScript
