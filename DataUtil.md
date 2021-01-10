@@ -1,4 +1,4 @@
-Provides utilities for [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/IData/)
+Provides utilities for [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/IData/).
 
 ## Methods
 Method | Description
