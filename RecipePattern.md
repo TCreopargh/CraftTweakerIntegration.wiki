@@ -1,6 +1,7 @@
 A cool new way to add recipes!
 It's similar to how you register recipes using JSON.
 ## Methods
+Method | Description
 --- | ---
 static RecipePattern init(List<String> recipePattern) | returns a RecipePattern instance with the given pattern
 static RecipePattern init(IItemStack output, List<String> recipePattern) | 
