@@ -5,22 +5,23 @@ Method|Description
 static IDate now() | gets an IDate instance that indicates the current time
 static IDate fromTimeInMillis(long timeInMillis) | 
 static IDate parse(String format, String dateString) | format is a SimpleDateFormat, returns null if the format is wrong
-public static int ERA() | Used in IDate methods that require a field
-public static int YEAR() | Used in IDate methods that require a field
-public static int MONTH() | Used in IDate methods that require a field
-public static int WEEK_OF_YEAR() | Used in IDate methods that require a field
-public static int WEEK_OF_MONTH() | Used in IDate methods that require a field
-public static int DATE() | Used in IDate methods that require a field
-public static int DAY_OF_MONTH() | Used in IDate methods that require a field
-public static int DAY_OF_YEAR() | Used in IDate methods that require a field
-public static int DAY_OF_WEEK() | Used in IDate methods that require a field
-public static int DAY_OF_WEEK_IN_MONTH() | Used in IDate methods that require a field
-public static int AM_PM() | Used in IDate methods that require a field
-public static int HOUR() | Used in IDate methods that require a field
-public static int HOUR_OF_DAY() | Used in IDate methods that require a field
-public static int MINUTE() | Used in IDate methods that require a field
-public static int SECOND() | Used in IDate methods that require a field
-public static int MILLISECOND() | Used in IDate methods that require a field
+public static int ERA() | Field type representation
+public static int YEAR() | Field type representation
+public static int MONTH() | Field type representation
+public static int WEEK_OF_YEAR() | Field type representation
+public static int WEEK_OF_MONTH() | Field type representation
+public static int DATE() | Field type representation
+public static int DAY_OF_MONTH() | Field type representation
+public static int DAY_OF_YEAR() | Field type representation
+public static int DAY_OF_WEEK() | Field type representation
+public static int DAY_OF_WEEK_IN_MONTH() | Field type representation
+public static int AM_PM() | Field type representation
+public static int HOUR() | Field type representation
+public static int HOUR_OF_DAY() | Field type representation
+public static int MINUTE() | Field type representation
+public static int SECOND() | Field type representation
+public static int MILLISECOND() | Field type representation
+
 public static int SUNDAY() | Used in DAY_OF_WEEK field
 public static int MONDAY() | Used in DAY_OF_WEEK field
 public static int TUESDAY() | Used in DAY_OF_WEEK field
