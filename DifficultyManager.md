@@ -3,7 +3,7 @@ ScalingHealth must be installed for this to work.
 
 Importing class
 ``` ZenScript
-import mods.ctutil.scalinghealth.DifficultyManager;
+import mods.ctintegration.scalinghealth.DifficultyManager;
 ```
 ## Methods
 Method | Description
