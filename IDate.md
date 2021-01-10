@@ -24,6 +24,6 @@ String toString()|Formats the date with yyyy-MM-dd HH:mm:ss
 String format(String formatString)|For how to format the date, see [this](URL 'https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html')
 
 ## Operators
-You can compare two `IDate`s with <, >, <=, >=, == and !=.
+You can compare two `IDate` instances with <, >, <=, >=, == and !=.
 
 
