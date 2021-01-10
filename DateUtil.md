@@ -2,7 +2,7 @@ Provides utilities for the [IDate](https://github.com/TCreopargh/CraftTweakerInt
 
 Importing class
 ``` ZenScript
-import mods.ctutil.date.DateUtil;
+import mods.ctintegration.date.DateUtil;
 ```
 ## Methods
 Method|Description
