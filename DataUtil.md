@@ -2,7 +2,7 @@ Provides utilities for [IData](https://docs.blamejared.com/1.12/en/Vanilla/Data/
 
 Importing class
 ``` ZenScript
-import mods.ctutil.util.DataUtil;
+import mods.ctintegration.util.DataUtil;
 ```
 ## Methods
 Method | Description
