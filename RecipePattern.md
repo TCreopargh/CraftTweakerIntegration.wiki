@@ -1,5 +1,11 @@
 A cool new way to add recipes!
+
 It's similar to how you register recipes using JSON.
+
+Importing class
+``` ZenScript
+import mods.ctintegration.util.RecipePattern;
+```
 ## Methods
 Method | Description
 --- | ---
