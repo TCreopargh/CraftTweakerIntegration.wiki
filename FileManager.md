@@ -17,7 +17,7 @@ static boolean writeToFile(String relativePath, String content) | Default charse
 ``` ZenScript
 events.onPlayerLoggedIn(function (event as crafttweaker.event.PlayerLoggedInEvent) {
     Thread.create(function() {
-        FileManager.writeToFile("dumps/b.txt", player.data.toJson());
+        FileManager.writeToFile("dumps/test.txt", player.data.toJson());
         player.sendChat(FileManager.readFromFile("crafttweaker.log"));
     }).start();
 });
