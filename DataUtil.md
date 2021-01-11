@@ -16,6 +16,7 @@ static String toJson(IData data) | [Experimental] converts an IData to JSON. Som
 ## IData expansion
 You can now call these methods on an IData object.
 Method | Desription
+--- | ---
 static String toNBTString(IData data) |
 static String getRawString(IData data) |
 static String toJson(IData data) |
