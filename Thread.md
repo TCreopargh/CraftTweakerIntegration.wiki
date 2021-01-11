@@ -27,7 +27,7 @@ boolean isInterrrupted() |
 
 ```ZenScript
 events.onPlayerLoggedIn(function (event as crafttweaker.event.PlayerLoggedInEvent) {
-    // This sends a message to player 1 second after they join the game
+    // This sends a message to the player 1 second after they join the game
     Thread.create(function() {
         Thread.sleep(1000);
         player.sendChat("aaa");
