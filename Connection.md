@@ -38,18 +38,21 @@ var str as string = Connection.openUrl("https://pastebin.com/raw/zPSmcnJE")
 Post request example:
 Note: you are meant to use your own website to proceed post requests, if you make post request to other websites you will very likely get error 403 or read timeouts.
 ``` ZenScript
-Thread.create(function() {  //Make sure to put your connections in threads because if you don't it will suspend the server for a while.
-    var response = Connection.openUrl("http://example.com/test.php") 
-    .setRequestMethod("POST")
-    .setDoInput(true)
-    .setDoOutput(true)
-    .setUseCaches(false)
-    .setInstanceFollowRedirects(false)
-    .post({
-        id: "234424",
-        num: 23456
-    })
-    .readToString();
-    player.sendChat(response + "\n:D");
-}).start();
+events.onPlayerLoggedIn(function (event as crafttweaker.event.PlayerLoggedInEvent) {
+    var player = event.player;
+    Thread.create(function() {  //Make sure to put your connections in threads because if you don't it will suspend the server for a while.
+        var response = Connection.openUrl("http://example.com/test.php") 
+        .setRequestMethod("POST")
+        .setDoInput(true)
+        .setDoOutput(true)
+        .setUseCaches(false)
+        .setInstanceFollowRedirects(false)
+        .post({
+            id: "234424",
+            num: 23456
+        })
+        .readToString();
+        player.sendChat(response + "\n:D");
+    }).start();
+});
 ```
