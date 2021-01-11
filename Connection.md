@@ -22,7 +22,7 @@ Connection setInstanceFollowRedirects(boolean instanceFollowRedirects) |
 Connection post(IData data) | Sends a post request if Request Method is "POST". the IData here should not contain nested maps or arrays, and it must be a DataMap.
 Connection connect() |
 Connection disconnect() |
-Connection writeString(String str) |
+Connection writeString(String str) | Writes string to the output stream of the connection. Encoding is UTF-8.
 int getResponseCode() |
 String readToStringAndDisconnect() | Disconnects after reading.
 
