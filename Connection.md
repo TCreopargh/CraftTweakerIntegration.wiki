@@ -23,6 +23,7 @@ Connection post(IData data) | Sends a post request if Request Method is "POST". 
 Connection connect() |
 Connection disconnect() |
 Connection writeString(String str) | Writes string to the output stream of the connection. Encoding is UTF-8.
+Connection writeString(String str, String charSet) | assigns the encoding method.
 int getResponseCode() |
 String readToStringAndDisconnect() | Disconnects after reading.
 
