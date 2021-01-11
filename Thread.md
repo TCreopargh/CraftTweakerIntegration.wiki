@@ -12,8 +12,8 @@ static CTThread create(IRunnable action) | Returns a Thread object
 static CTThread create(String name, IRunnable action) | 
 void run() | Note: same as run method in Java, this does not start a thread. Use start() to run threads.
 void start() | Starts a thread
-boolean isDeamon() | for all methods below, please refer to Java thread methods for usage
-void setDeamon(boolean deamon) |
+boolean isDaemon() | for all methods below, please refer to Java thread methods for usage
+void setDaemon(boolean daemon) |
 String getName() |
 void setName(String name) |
 long getId() | 
