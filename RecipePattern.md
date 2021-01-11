@@ -59,7 +59,7 @@ RecipePattern.init(<minecraft:wool>, [
 .setMirrored(true)
 .setName("blabla")
 .setAction(function(out, cInfo, player) {
-	player.xp += 1;
+    player.xp += 1;
 })
 .build();
 ```
