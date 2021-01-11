@@ -1,4 +1,5 @@
 Allows to read/write of files in minecraft folder for debug or documentation purposes.
+
 Note: due to security reasons this is currently limited to your /dumps folder.
 
 Importing class
