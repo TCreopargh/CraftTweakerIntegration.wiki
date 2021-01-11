@@ -19,11 +19,12 @@ Connection setRequestMethod(String method) |
 Connection setFixedLengthStreamingMode(int length) |
 Connection setUseCaches(boolean useCaches) |
 Connection setInstanceFollowRedirects(boolean instanceFollowRedirects) |
-Connection post(IData data) | Sends a post request if Request Method is "POST". the IData here should not contain nested maps or arrays, and it must be a DataMap.
+Connection post(IData data) | Sends a post request if Request Method is "POST". the IData here should not contain nested maps or arrays, and it must be a DataMap. Charset is UTF-8
+Connection post(IData data, String charset) | Uses a different charset than UTF-8
 Connection connect() |
 Connection disconnect() |
 Connection writeString(String str) | Writes string to the output stream of the connection. Encoding is UTF-8.
-Connection writeString(String str, String charSet) | assigns the encoding method.
+Connection writeString(String str, String charset) | assigns the encoding method.
 int getResponseCode() |
 String readToStringAndDisconnect() | Disconnects after reading.
 
