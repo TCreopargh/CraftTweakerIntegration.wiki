@@ -4,6 +4,6 @@ You can call these methods on an IWorld instance.
 Method | Description
 --- | ---
 boolean isBloodMoon() | Returns true if a blood moon is happening
-boolean isStarShower() | 
-boolean isFullMoon() |
-isHarvestMoon() |
+boolean isStarShower() | Returns true if a star shower is happening
+boolean isFullMoon() | Returns true if a full moon is happening
+isHarvestMoon() | Returns true if a harvest moon is happening
