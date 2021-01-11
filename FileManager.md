@@ -1,4 +1,5 @@
 Allows to read/write of files in minecraft folder for debug or documentation purposes.
+
 Importing class
 ```ZenScript
 import mods.ctintegration.file.FileManager;
