@@ -21,7 +21,7 @@ boolean isAlive() |
 int getPriority() |
 void setPriority(int priority) |
 void interrupt() |
-boolean isInterrrupted() |
+boolean isInterrupted() |
 
 ## Examples
 
