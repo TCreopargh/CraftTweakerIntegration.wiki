@@ -27,7 +27,7 @@ void build() | call this after everything is set up, this registers the craft ta
 Getter Name | Return Type | description
 --- | --- | ---
 ingredients | IIngredient[][] | retrieves the 2d array of [IIngredient](https://docs.blamejared.com/1.12/en/Vanilla/Variable_Types/IIngredient/) from the mapping
-shapelessIngredients | IIngredient[][] | same as above but for shapeless recipes and is a 1d array. You can call this without calling setShapeless(true)
+shapelessIngredients | IIngredient[] | same as above but is for shapeless recipes and is a 1d array. You can call this without calling setShapeless(true)
 
 ## Examples
 
