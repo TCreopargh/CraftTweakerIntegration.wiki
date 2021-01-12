@@ -4,6 +4,7 @@ Importing class
 
 ## Methods
 Method | Description
+--- | ---
 static void sort(int[] array) | Sorts an array in ascending order
 static void sort(double[] array) |
 static void sort(float[] array) |
