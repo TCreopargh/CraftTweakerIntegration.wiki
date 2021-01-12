@@ -33,8 +33,8 @@ static boolean isDirectory(String relativePath) | Returns if the path is a direc
 events.onPlayerLoggedIn(function (event as crafttweaker.event.PlayerLoggedInEvent) {
     var player = event.player;
     Thread.create(function() {
-        FileManager.writeToFile("test.txt", player.data.toJson());
-        player.sendChat(FileManager.readFromFile("aaa.txt"));
+        FileManager.writeToFile("dumps/test.txt", player.data.toJson());
+        player.sendChat(FileManager.readFromFile("dumps/aaa.txt"));
     }).start();
 });
 ```
