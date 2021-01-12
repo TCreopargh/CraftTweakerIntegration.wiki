@@ -9,9 +9,9 @@ import mods.ctintegration.util.RecipePattern;
 ## Methods
 Method | Description
 --- | ---
-static RecipePattern init(List<String> recipePattern) | returns a RecipePattern instance with the given pattern
-static RecipePattern init(IItemStack output, List<String> recipePattern) | 
-static RecipePattern init(String name, IItemStack output, List<String> recipePattern) |
+static RecipePattern init(String[] recipePattern) | returns a RecipePattern instance with the given pattern
+static RecipePattern init(IItemStack output, String[] recipePattern) | 
+static RecipePattern init(String name, IItemStack output, String[] recipePattern) |
 RecipePattern with(String character, IIngredient ingredient) | maps a character to an [IIngredient](https://docs.blamejared.com/1.12/en/Vanilla/Variable_Types/IIngredient/). the string must only contain one character!
 RecipePattern and(String character, IIngredient ingredient) | same as `with`, but cooler
 RecipePattern withOutput(IItemStack output) | sets the output
