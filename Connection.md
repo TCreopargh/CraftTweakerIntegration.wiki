@@ -11,7 +11,8 @@ static Connection openUrl(String urlString) | Returns a Connection instance with
 Connection setConnectTimeout(int timeout) | Default timeout is 5000 if you don't set this. Don't set it too high.
 Connection setReadTimeout(int timeout) | Sets the read timeout, default is 5000
 Connection setRequestProperty(String key, String value) | Don't use this if you have no idea what it is
-String readToString() | gets all of the raw text from the requested URL. Returns null if caught exception.
+String readToString(String charset) | gets all of the raw text from the requested URL. Returns null if caught exception.
+String readToString() | Default charset is UTF-8
 Connection setDoInput(boolean doInput) | For methods without description, refer to [HttpURLConnection](https://docs.oracle.com/javase/7/docs/api/java/net/HttpURLConnection.html) in Java for their usages.
 Connection setDoOutput(boolean doOutput) |
 Connection addRequestProperty(String key, String value) |
@@ -27,6 +28,7 @@ Connection writeString(String str) | Writes string to the output stream of the c
 Connection writeString(String str, String charset) | assigns the encoding method.
 int getResponseCode() |
 String readToStringAndDisconnect() | Disconnects after reading.
+String readToStringAndDisconnect(String charset) | 
 
 ## Example
 ``` ZenScript
