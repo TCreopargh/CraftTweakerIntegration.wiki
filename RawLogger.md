@@ -6,5 +6,5 @@ Importing class
 mods.ctintegration.util.RawLogger
 ```
 
-##Methods
-Just one: static void logRaw(String message) : logs the given string into the raw log file.
+## Methods
+Only one: static void logRaw(String message) : logs the given string into the raw log file.
