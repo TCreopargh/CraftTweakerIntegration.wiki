@@ -23,6 +23,13 @@ Getter | Return Type | Setter | Setter Parameters | Description
 emc | long | emc | long |
 emcSellValue | long | - | - |
 
+### IPlayer expansion
+You can call these methods on an IPlayer instance.
+
+Getter | Return Type | Setter | Setter Parameters | Description
+--- | --- | --- | --- | ---
+personalEMC | long | personalEMC | long | Manipulate the player's personal EMC value.
+
 ## Examples
 ``` ZenScript
 print("emc: " + <minecraft:gold_ingot>.emc); // Prints 0
