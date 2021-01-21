@@ -9,4 +9,5 @@ void removeExperience(int amount) | removes experience points
 int getTotalXP()  | returns total XP amount the player has
 
 ZenGetter | Return Type | Description
+--- | --- | ---
 bedLocation | IBlockPos | Check if the return value is null before using!
