@@ -16,8 +16,3 @@ bedLocation | IBlockPos | Check if the return value is null before using!
 Methods | Description
 --- | --- 
 void setOrCreateGameRule(String key, String value) | For more gamerule operations please install CraftTweaker Utils, this is just a missing feature from it
-
-## IEntityLivingBase Expansion
-Methods | Description
---- | ---
-IPotionEffect[] getAllPotionEffects() | Get a list of all active potion effects of an IEntityLivingBase object
