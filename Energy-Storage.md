@@ -1,0 +1,2 @@
+The IEnergyStorage interface lets you manipulate an energy (FE or RF) storing item.
+You can get an instance of it by calling IItemStack#energy. Make sure to check if it is an energy storage before doing this!
