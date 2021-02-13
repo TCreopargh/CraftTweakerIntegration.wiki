@@ -26,6 +26,8 @@ thaumcraftKnowledge | IPlayerKnowledge | - | - |
 
 ## IWorld Expansion
 You can call these on an IWorld instance.
+Method | Description
+--- | ---
 public static void addVis(IWorld world, IBlockPos pos, float amount) | 
 public static void addFlux(IWorld world, IBlockPos pos, float amount) | 
 public static void drainVis(IWorld world, IBlockPos pos, float amount, @Optional boolean simulate) | 
