@@ -18,5 +18,8 @@ Methods | Description
 --- | ---
 IData asData(IItemStack itemStack) (Also a ZenCaster) | Serializes an ItemStack into its NBT form
 IItemStack fromData(IData data) | Deserialize from NBT
-IEnergyStorage getEnergy(IItemStack itemStack) | Get an IEnergyStorage instance from the item stack. Will produce an error if the item is not an energy container.
 boolean isEnergyStorage(IItemStack itemStack) | Returns true if the itemstack is capable of storing energy
+
+ZenGetter | Return Type | Description
+--- | --- | ---
+energy | IEnergyStorage | Get an IEnergyStorage instance from the item stack. Will produce an error if the item is not an energy container.
