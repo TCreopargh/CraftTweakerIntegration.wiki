@@ -19,6 +19,7 @@ void sync(IPlayer player) |
 ## IPlayer Expansion
 You can call these on an IPlayer instance.
 ZenGetter | return type | ZenSetter | parameter | Description
+--- | --- | --- | --- | ---
 warpNormal | int | warpNormal | int |
 warpTemporary | int | warpTemporary | int |
 warpPermanent | int | warpPermanent | int |
