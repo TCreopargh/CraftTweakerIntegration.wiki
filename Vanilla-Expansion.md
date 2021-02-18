@@ -7,7 +7,7 @@ Methods | Description
 void addExperience(int amount) | adds experiece points, instead of levels
 void removeExperience(int amount) | removes experience points
 int getTotalXP()  | returns total XP amount the player has
-void playSound(IPlayer player, String soundResourceLocation, float volume, float pitch) | Note: Client and server players have different behaviors. For more info see how forge handles sound events.
+void playSound(IPlayer player, String soundResourceLocation, float volume, float pitch) | Note: Client and server players have different behaviors. For more info see how forge handles sound events. Check for whether the world is remote to determine what side it is on. 
 
 ## IWorld Expansion
 Methods | Description
