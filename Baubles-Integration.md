@@ -11,7 +11,7 @@ If the bauble is not found, returns -1.
 ## IBaublesInventory
 Import:
 ```ZenScript
-`import mods.ctintegration.baubles.IBaubleInventory;`
+import mods.ctintegration.baubles.IBaubleInventory;
 ```
 Method | Description
 --- | ---
