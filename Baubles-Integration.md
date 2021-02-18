@@ -53,7 +53,7 @@ baubleTest.onWornTick = function(itemStack, player) {
 baubleTest.onUnequipped = function(itemStack, player) {
     if(player instanceof IPlayer) {
         var player1 as IPlayer = player;
-        player1.addExperience(-10);
+        player1.removeExperience(10);
     }
 };
 baubleTest.onEquipped = function(itemStack, player) {
