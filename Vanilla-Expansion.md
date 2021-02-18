@@ -7,11 +7,14 @@ Methods | Description
 void addExperience(int amount) | adds experiece points, instead of levels
 void removeExperience(int amount) | removes experience points
 int getTotalXP()  | returns total XP amount the player has
+void playSound(IPlayer player, String soundResourceLocation, float volume, float pitch) | Note: Client and server players have different behaviors. For more info see how forge handles sound events.
 
 ## IWorld Expansion
 Methods | Description
 --- | --- 
 void setOrCreateGameRule(String key, String value) | For more gamerule operations please install CraftTweaker Utils, this is just a missing feature from it
+void playSound(IWorld world, String soundResourceLocation, String soundCategory, Position3f location, float volume, float pitch, @Optional boolean distanceDelay) | 
+
 
 ## IItemStack Expansion
 Methods | Description
