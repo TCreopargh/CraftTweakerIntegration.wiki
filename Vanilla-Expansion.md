@@ -7,7 +7,11 @@ Methods | Description
 void addExperience(int amount) | adds experiece points, instead of levels
 void removeExperience(int amount) | removes experience points
 int getTotalXP()  | returns total XP amount the player has
-void playSound(IPlayer player, String soundResourceLocation, float volume, float pitch) | Note: Client and server players have different behaviors. For more info see how forge handles sound events. Check for whether the world is remote to determine what side it is on. 
+void playSound(String soundResourceLocation, float volume, float pitch) | Note: Client and server players have different behaviors. For more info see how forge handles sound events. Check for whether the world is remote to determine what side it is on. 
+sendPlaySoundPacket(String soundResourceLocation, String soundCategory, Position3f pos, float volume, float pitch) | Makes the player play a sound on their client
+boolean isPlayerMP() | returns true if the IPlayer's internal object is an instance of EntityPlayerMP (server side player)
+IAdvancementProgress getAdvancementProgress(IAdvancement advancement) | Get the progress of an advancement. Note that the player must be an instance of EntityPlayerMP or this will return null
+
 
 ## IWorld Expansion
 Methods | Description
