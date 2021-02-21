@@ -30,3 +30,16 @@ boolean isEnergyStorage(IItemStack itemStack) | Returns true if the itemstack is
 ZenGetter | Return Type | Description
 --- | --- | ---
 energy | IEnergyStorage | Get an IEnergyStorage instance from the item stack. Will produce an error if the item is not an energy container.
+
+## IServer Expansion
+ZenGetter | Return Type | Description
+--- | --- | ---
+players | IPlayer[] | A list of all players on the server
+playerCount | int | 
+maxPlayers | int | 
+
+Methods | Description
+--- | ---
+IPlayer getPlayerByUUID(String uuid) |
+IPlayer getPlayerByUsername(String name) |
+void broadcastMessage(ITextComponent message, @Optional boolean isSystem) | Sends a message to all players and print in server logs. If isSystem is true it's a system message, otherwise it's chat message
