@@ -44,19 +44,19 @@ Example
 ```ZenScript
 var baubleTest = VanillaFactory.createBaubleItem("test_bauble");
 baubleTest.rarity = "rare";
-baubleTest.onWornTick = function(itemStack, wearer) {
+baubleTest.onWornTick = function(bauble, wearer) {
     if(wearer instanceof IPlayer) {
         var player as IPlayer = wearer;
         player.addExperience(1);
     }
 };
-baubleTest.onUnequipped = function(itemStack, wearer) {
+baubleTest.onUnequipped = function(bauble, wearer) {
     if(wearer instanceof IPlayer) {
         var player as IPlayer = wearer;
         player.removeExperience(10);
     }
 };
-baubleTest.onEquipped = function(itemStack, wearer) {
+baubleTest.onEquipped = function(bauble, wearer) {
     if(wearer instanceof IPlayer) {
         var player as IPlayer = wearer;
         player.addExperience(10);
