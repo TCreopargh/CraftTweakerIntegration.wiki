@@ -1,6 +1,9 @@
 Provides array utilities.
 
 Importing class
+```ZenScript
+import mods.ctintegration.util.ArrayUtil
+```
 
 ## Methods
 Method | Description
