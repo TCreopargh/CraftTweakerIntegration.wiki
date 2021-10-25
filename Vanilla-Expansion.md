@@ -17,7 +17,7 @@ IAdvancementProgress getAdvancementProgress(IAdvancement advancement) | Get the 
 Methods | Description
 --- | --- 
 void setOrCreateGameRule(String key, String value) | For more gamerule operations please install CraftTweaker Utils, this is just a missing feature from it
-void playSound(IWorld world, String soundResourceLocation, String soundCategory, Position3f location, float volume, float pitch, @Optional boolean distanceDelay) | 
+void playSound(String soundResourceLocation, String soundCategory, Position3f location, float volume, float pitch, @Optional boolean distanceDelay) | 
 
 
 ## IItemStack Expansion
